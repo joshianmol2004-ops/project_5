@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+.DS_Store
+
+# Sensitive files
+*.pem
+*.key
+
+# Temporary files
+*.log
+
+# Keep data and models only if intentionally versioned
